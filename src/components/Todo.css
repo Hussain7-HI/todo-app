@@ -1,0 +1,154 @@
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+
+}
+.page {
+
+  min-height: 100vh;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  background-image: url("../assets//icons/images/image4.jpg");
+
+  background-size: cover;       /* makes image fit full screen */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat; /* no repeating */
+}
+
+
+.page.dark {
+  background: #111827;
+  background-image: url("../assets//icons/images/image4.jpg");
+  
+  background-size: cover;       /* makes image fit full screen */
+  background-position: center;  /* center the image */
+  background-repeat: no-repeat; 
+}
+
+.todo-box {
+  margin-bottom: 45px;
+    margin-left: 189px;
+  background: rgb(188, 191, 139);
+  padding: 10px;
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(255, 66, 66, 0.3);
+}
+
+.page.dark .todo-box {
+  background: #465461;
+  color: rgb(193, 176, 176);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+input {
+  width: 75%;
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid #f56565;
+}
+
+.input-area button {
+  padding: 10px;
+  width: 100px;
+  border: none;
+  background: #2649e4;
+  color: white;
+  border-radius: 10px;
+  border: 1px solid #f56565;
+  cursor: pointer;
+}
+
+.filters {
+  display: flex;
+  gap: 5px;
+  margin: 15px 0;
+}
+
+.filters button {
+  flex: 1;
+  padding: 5px;
+  border-radius: 20px;
+  border: 1px solid #f56565;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-height: 190px;      /* 👈 box kulla limit */
+  overflow-y: auto;       /* 👈 vertical scroll */
+}
+
+
+
+
+
+li {
+  background: #f3f4f6;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  cursor: grab;
+}
+
+.page.dark li {
+  background: #161920;
+}
+
+li.done span {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+li button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* 🔔 TOAST – CORNER */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #22c55e;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  animation: slideIn 0.4s ease, fadeOut 2.5s ease forwards;
+  z-index: 999;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+  }
+}
+
